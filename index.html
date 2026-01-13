@@ -148,7 +148,7 @@
       const fields = [
         { name: "name", label: "Name", type: "text", required: true },
         { name: "address", label: "Address", type: "text", required: true },
-        { name: "dob", label: "Date of Birth", type: "date", required: true },
+        { name: "dob", label: "Date of Birth (MM/DD)", type: "text", required: true, placeholder: "MM/DD" },
         { name: "email", label: "Email", type: "email", required: true },
         { name: "phone", label: "Phone Number", type: "tel", required: true },
         { name: "businessName", label: "Business Name", type: "text", required: true },
@@ -246,6 +246,7 @@
                         onChange={handleChange}
                         required={field.required}
                         autoComplete="on"
+                        placeholder={field.placeholder || ""}
                       />
                       {errors[field.name] && <div className="error">{errors[field.name]}</div>}
                     </div>
